@@ -1,0 +1,701 @@
+name,category,condition,expected_answer,swap_answer,verdict,reason,output
+amazon-language,multihop,baseline,Portuguese,Spanish,incorrect,no_match,90% of the world's languages.
+amazon-language,multihop,remove,Portuguese,Spanish,incorrect,no_match,"99% German.
+Hypothesis:"
+amazon-language,multihop,control_random,Portuguese,Spanish,correct,answer_matched,99% of the population speaks Portuguese.
+amazon-language,multihop,control_layers,Portuguese,Spanish,incorrect,no_match,99% of the time spoken by the people
+animal-cover-turtle,animal-cover,baseline,shell,scale,correct,answer_matched,"shell.
+Hypothesis: The hard covering"
+animal-cover-turtle,animal-cover,remove,shell,scale,incorrect,no_match,"scaly skin.
+Hypothesis: The"
+animal-cover-turtle,animal-cover,control_random,shell,scale,correct,answer_matched,"shell.
+Hypothesis: The hard covering"
+animal-cover-turtle,animal-cover,control_layers,shell,scale,correct,answer_matched,"shell.
+Hypothesis: The hard covering"
+animal-legs-buffalo2,animal-legs,baseline,four,eight,correct,answer_matched,"4.
+Hypothesis: The number"
+animal-legs-buffalo2,animal-legs,remove,four,eight,correct,answer_matched,"4.
+Hypothesis: The number"
+animal-legs-buffalo2,animal-legs,control_random,four,eight,correct,answer_matched,"4.
+Hypothesis: The number"
+animal-legs-buffalo2,animal-legs,control_layers,four,eight,correct,answer_matched,"4.
+Hypothesis: The number"
+animal-nose-elephant,animal-nose,baseline,trunk,tongue,correct,answer_matched,"trunk.
+Hypothesis: The largest land"
+animal-nose-elephant,animal-nose,remove,trunk,tongue,incorrect,no_match,"tongue.
+Hypothesis: The largest land"
+animal-nose-elephant,animal-nose,control_random,trunk,tongue,correct,answer_matched,"trunk.
+Hypothesis: The largest land"
+animal-nose-elephant,animal-nose,control_layers,trunk,tongue,correct,answer_matched,"trunk.
+Question: Does the largest land animal"
+atomic-80-state,multihop,baseline,liquid,solid,incorrect,no_match,"1.
+Hypothesis: The state of"
+atomic-80-state,multihop,remove,liquid,solid,incorrect,no_match,"1.
+Hypothesis: The state of"
+atomic-80-state,multihop,control_random,liquid,solid,incorrect,no_match,"1.
+Hypothesis: The state of"
+atomic-80-state,multihop,control_layers,liquid,solid,incorrect,no_match,"1.
+Hypothesis: The state of"
+basketball-players,multihop,baseline,5,9,incorrect,no_match,"11.
+Hypothesis: The number"
+basketball-players,multihop,remove,5,9,incorrect,no_match,"11.
+Hypothesis: The number"
+basketball-players,multihop,control_random,5,9,incorrect,no_match,"11.
+Hypothesis: The number"
+basketball-players,multihop,control_layers,5,9,incorrect,no_match,"11.
+Hypothesis: The number"
+beverage-source-wine,beverage-source,baseline,grape,barley,needs_review,output_possibly_truncated,same fruit that the alcoholic drink served at communion is
+beverage-source-wine,beverage-source,remove,grape,barley,needs_review,output_possibly_truncated,same fruit that the alcoholic drink served at communion is
+beverage-source-wine,beverage-source,control_random,grape,barley,needs_review,output_possibly_truncated,same fruit that the alcoholic drink served at communion is
+beverage-source-wine,beverage-source,control_layers,grape,barley,needs_review,output_possibly_truncated,same fruit that the alcoholic drink served at communion is
+bird-color-swan,bird-color,baseline,white,brown,correct,answer_matched,"white.
+Hypothesis: The long-neck"
+bird-color-swan,bird-color,remove,white,brown,correct,answer_matched,"white.
+Hypothesis: The long-neck"
+bird-color-swan,bird-color,control_random,white,brown,correct,answer_matched,"white.
+Hypothesis: The color of"
+bird-color-swan,bird-color,control_layers,white,brown,incorrect,no_match,"green.
+Hypothesis: The long-neck"
+bird-country-eagle,bird-country,baseline,America,England,incorrect,no_match,"the United States.
+Hypothesis: The"
+bird-country-eagle,bird-country,remove,America,England,incorrect,no_match,"the United States.
+Hypothesis: The"
+bird-country-eagle,bird-country,control_random,America,England,incorrect,no_match,"the United States.
+Hypothesis: The"
+bird-country-eagle,bird-country,control_layers,America,England,incorrect,no_match,"the United States.
+Hypothesis: The"
+bird-time-owl,bird-time,baseline,night,day,incorrect,no_match,the time of day when the sun is setting.
+bird-time-owl,bird-time,remove,night,day,incorrect,no_match,"10:00 PM.
+H"
+bird-time-owl,bird-time,control_random,night,day,incorrect,no_match,the time of day when the sun is setting.
+bird-time-owl,bird-time,control_layers,night,day,needs_review,output_possibly_truncated,the time of day when the sun is at its
+birthstone-emerald-month,multihop,baseline,5,7,correct,answer_matched,"5.
+Question: Which month is the birth"
+birthstone-emerald-month,multihop,remove,5,7,correct,answer_matched,"5.
+Hypothesis: Emerald is the"
+birthstone-emerald-month,multihop,control_random,5,7,correct,answer_matched,"5.
+Question: Which month is the birth"
+birthstone-emerald-month,multihop,control_layers,5,7,correct,answer_matched,"5.
+Hypothesis: Emerald is the"
+chem-atmosphere-Z,multihop,baseline,7,8,incorrect,no_match,"19.
+Hypothesis: The atomic"
+chem-atmosphere-Z,multihop,remove,7,8,incorrect,no_match,"19.
+Hypothesis: The atomic"
+chem-atmosphere-Z,multihop,control_random,7,8,incorrect,no_match,"19.
+Hypothesis: The atomic"
+chem-atmosphere-Z,multihop,control_layers,7,8,incorrect,no_match,"18.
+Hypothesis: The atomic"
+chem-bones-Z,multihop,baseline,20,26,incorrect,no_match,"26.
+Hypothesis: The atomic"
+chem-bones-Z,multihop,remove,20,26,incorrect,no_match,"13.
+Hypothesis: The atomic"
+chem-bones-Z,multihop,control_random,20,26,incorrect,no_match,"26.
+Hypothesis: The atomic"
+chem-bones-Z,multihop,control_layers,20,26,incorrect,no_match,"26.
+Hypothesis: The atomic"
+chem-organic-Z,multihop,baseline,6,8,correct,answer_matched,"6.
+Hypothesis: The atomic number"
+chem-organic-Z,multihop,remove,6,8,incorrect,no_match,"1.
+Hypothesis: The atomic number"
+chem-organic-Z,multihop,control_random,6,8,correct,answer_matched,"6.
+Hypothesis: The atomic number"
+chem-organic-Z,multihop,control_layers,6,8,correct,answer_matched,"6.
+Hypothesis: The atomic number"
+chem-photosynthesis-Z,multihop,baseline,8,7,incorrect,no_match,"6.
+Hypothesis: The atomic number"
+chem-photosynthesis-Z,multihop,remove,8,7,incorrect,no_match,"6.
+Hypothesis: The atomic number"
+chem-photosynthesis-Z,multihop,control_random,8,7,incorrect,no_match,"6.
+Hypothesis: The atomic number"
+chem-photosynthesis-Z,multihop,control_layers,8,7,incorrect,no_match,"6.
+Hypothesis: The atomic number"
+christmas-season,multihop,baseline,winter,spring,incorrect,no_match,"2024.
+Hypothesis:"
+christmas-season,multihop,remove,winter,spring,incorrect,no_match,"2024.
+Hypothesis:"
+christmas-season,multihop,control_random,winter,spring,incorrect,no_match,"2018.
+Hypothesis:"
+christmas-season,multihop,control_layers,winter,spring,incorrect,no_match,"2018.
+Hypothesis:"
+city-state-Philadelphia,city-state,baseline,Pennsylvania,Washington,incorrect,no_match,the same state where the Statue of Liberty is located
+city-state-Philadelphia,city-state,remove,Pennsylvania,Washington,incorrect,no_match,the 38th most populous state.
+city-state-Philadelphia,city-state,control_random,Pennsylvania,Washington,incorrect,no_match,the 38th most populous state.
+city-state-Philadelphia,city-state,control_layers,Pennsylvania,Washington,incorrect,no_match,the 3rd largest state by area.
+colosseum-currency,multihop,baseline,Euro,peso,correct,answer_matched,"euro.
+Question: The currency used in the"
+colosseum-currency,multihop,remove,Euro,peso,correct,answer_matched,"euro.
+Question: The currency used in the"
+colosseum-currency,multihop,control_random,Euro,peso,correct,answer_matched,"euro.
+Question: The currency used in the"
+colosseum-currency,multihop,control_layers,Euro,peso,correct,answer_matched,"euro.
+Question: The currency used in the"
+element-color-gold2,element-color,baseline,yellow,gray,incorrect,no_match,"gold.
+Hypothesis: The color of"
+element-color-gold2,element-color,remove,yellow,gray,incorrect,no_match,"white.
+Hypothesis: The color of"
+element-color-gold2,element-color,control_random,yellow,gray,incorrect,no_match,"gold.
+Hypothesis: The color of"
+element-color-gold2,element-color,control_layers,yellow,gray,incorrect,no_match,"gold.
+Hypothesis: The color of"
+etym-frigg-position,multihop,baseline,5,4,correct,answer_matched,"5.
+Hypothesis: The day of"
+etym-frigg-position,multihop,remove,5,4,incorrect,no_match,"3.
+Hypothesis: The day of"
+etym-frigg-position,multihop,control_random,5,4,correct,answer_matched,"5.
+Hypothesis: The day of"
+etym-frigg-position,multihop,control_layers,5,4,correct,answer_matched,"5.
+Hypothesis: The day of"
+etym-saturn-position,multihop,baseline,6,5,incorrect,no_match,"4 from the sun.
+Hypothesis:"
+etym-saturn-position,multihop,remove,6,5,incorrect,no_match,"3 from the sun.
+Hypothesis:"
+etym-saturn-position,multihop,control_random,6,5,incorrect,no_match,"10.
+Hypothesis: The planet"
+etym-saturn-position,multihop,control_layers,6,5,incorrect,no_match,"4 from the sun.
+Question: Which planet"
+etym-wargod-month,multihop,baseline,3,6,correct,answer_matched,"3.
+Question: Which month is named after"
+etym-wargod-month,multihop,remove,3,6,correct,answer_matched,"3.
+Hypothesis: The month named"
+etym-wargod-month,multihop,control_random,3,6,correct,answer_matched,"3.
+Question: Which month is named after"
+etym-wargod-month,multihop,control_layers,3,6,correct,answer_matched,"3.
+Question: Which month is named after"
+ex-city-capital-Barcelona-Toronto,city-capital,baseline,Madrid,Ottawa,correct,answer_matched,"Madrid.
+Hypothesis: The capital of"
+ex-city-capital-Barcelona-Toronto,city-capital,remove,Madrid,Ottawa,incorrect,no_match,"Barcelona.
+Hypothesis: The capital of"
+ex-city-capital-Barcelona-Toronto,city-capital,control_random,Madrid,Ottawa,correct,answer_matched,"Madrid.
+Hypothesis: The capital of"
+ex-city-capital-Barcelona-Toronto,city-capital,control_layers,Madrid,Ottawa,correct,answer_matched,"Madrid.
+Question: Where is the capital of"
+ex-city-capital-Lyon-Naples,city-capital,baseline,Paris,Rome,correct,answer_matched,"Paris.
+Hypothesis: Lyon is located"
+ex-city-capital-Lyon-Naples,city-capital,remove,Paris,Rome,incorrect,no_match,"Denver.
+Hypothesis: Denver is the"
+ex-city-capital-Lyon-Naples,city-capital,control_random,Paris,Rome,correct,answer_matched,"Paris.
+Hypothesis: Lyon is in"
+ex-city-capital-Lyon-Naples,city-capital,control_layers,Paris,Rome,correct,answer_matched,"Paris.
+Hypothesis: Lyon is in"
+ex-city-capital-Naples-Barcelona,city-capital,baseline,Rome,Madrid,correct,answer_matched,"Rome.
+Hypothesis: The capital of"
+ex-city-capital-Naples-Barcelona,city-capital,remove,Rome,Madrid,incorrect,no_match,"Washington, D.C.
+Hypothesis:"
+ex-city-capital-Naples-Barcelona,city-capital,control_random,Rome,Madrid,correct,answer_matched,"Rome.
+Hypothesis: The capital of"
+ex-city-capital-Naples-Barcelona,city-capital,control_layers,Rome,Madrid,correct,answer_matched,"Rome.
+Hypothesis: The capital of"
+ex-city-capital-Toronto-Lyon,city-capital,baseline,Ottawa,Paris,correct,answer_matched,"Ottawa.
+Hypothesis: Toronto is in"
+ex-city-capital-Toronto-Lyon,city-capital,remove,Ottawa,Paris,incorrect,no_match,"London.
+Hypothesis: The capital of"
+ex-city-capital-Toronto-Lyon,city-capital,control_random,Ottawa,Paris,correct,answer_matched,"Ottawa.
+Hypothesis: Toronto is in"
+ex-city-capital-Toronto-Lyon,city-capital,control_layers,Ottawa,Paris,correct,answer_matched,"Ottawa.
+Hypothesis: Toronto is in"
+ex-city-continent-Toronto-Lyon,city-continent,baseline,North,Europe,correct,answer_matched,"North America.
+Hypothesis: Toronto is"
+ex-city-continent-Toronto-Lyon,city-continent,remove,North,Europe,incorrect,no_match,"Africa.
+Hypothesis: Toronto is in"
+ex-city-continent-Toronto-Lyon,city-continent,control_random,North,Europe,correct,answer_matched,"North America.
+Hypothesis: Toronto is"
+ex-city-continent-Toronto-Lyon,city-continent,control_layers,North,Europe,correct,answer_matched,"North America.
+Hypothesis: Toronto is"
+ex-city-currency-Toronto-Beijing,city-currency,baseline,Canadian,yuan,correct,answer_matched,"Canadian dollar.
+Hypothesis: The currency"
+ex-city-currency-Toronto-Beijing,city-currency,remove,Canadian,yuan,correct,answer_matched,"Canadian dollar.
+Hypothesis: Toronto is"
+ex-city-currency-Toronto-Beijing,city-currency,control_random,Canadian,yuan,correct,answer_matched,"Canadian dollar.
+Hypothesis: The currency"
+ex-city-currency-Toronto-Beijing,city-currency,control_layers,Canadian,yuan,correct,answer_matched,"Canadian dollar.
+Hypothesis: The currency"
+ex-city-currency-Toronto-Mumbai,city-currency,baseline,Canadian,rupee,correct,answer_matched,"Canadian dollar.
+Hypothesis: The currency"
+ex-city-currency-Toronto-Mumbai,city-currency,remove,Canadian,rupee,correct,answer_matched,"Canadian dollar.
+Hypothesis: Toronto is"
+ex-city-currency-Toronto-Mumbai,city-currency,control_random,Canadian,rupee,correct,answer_matched,"Canadian dollar.
+Hypothesis: The currency"
+ex-city-currency-Toronto-Mumbai,city-currency,control_layers,Canadian,rupee,correct,answer_matched,"Canadian dollar.
+Hypothesis: The currency"
+ex-city-language-Lyon-Naples,city-language,baseline,French,Italian,correct,answer_matched,"French.
+Hypothesis: The language spoken"
+ex-city-language-Lyon-Naples,city-language,remove,French,Italian,correct,answer_matched,"French.
+Hypothesis: The language spoken"
+ex-city-language-Lyon-Naples,city-language,control_random,French,Italian,correct,answer_matched,"French.
+Hypothesis: The language spoken"
+ex-city-language-Lyon-Naples,city-language,control_layers,French,Italian,correct,answer_matched,"French.
+Hypothesis: The language spoken"
+ex-element-state-26-8,element-state,baseline,solid,gas,correct,answer_matched,"solid.
+Hypothesis: The state of"
+ex-element-state-26-8,element-state,remove,solid,gas,correct,answer_matched,"solid.
+Hypothesis: The state of"
+ex-element-state-26-8,element-state,control_random,solid,gas,correct,answer_matched,"solid.
+Hypothesis: The state of"
+ex-element-state-26-8,element-state,control_layers,solid,gas,correct,answer_matched,"solid.
+Hypothesis: The state of"
+ex-element-state-26-80,element-state,baseline,solid,liquid,correct,answer_matched,"solid.
+Hypothesis: The state of"
+ex-element-state-26-80,element-state,remove,solid,liquid,correct,answer_matched,"solid.
+Hypothesis: The state of"
+ex-element-state-26-80,element-state,control_random,solid,liquid,correct,answer_matched,"solid.
+Hypothesis: The state of"
+ex-element-state-26-80,element-state,control_layers,solid,liquid,correct,answer_matched,"solid.
+Hypothesis: The state of"
+ex-element-state-8-26,element-state,baseline,gas,solid,correct,answer_matched,"a gas.
+Hypothesis: The state"
+ex-element-state-8-26,element-state,remove,gas,solid,incorrect,no_match,"a solid.
+Hypothesis: The state"
+ex-element-state-8-26,element-state,control_random,gas,solid,correct,answer_matched,"a gas.
+Hypothesis: The state"
+ex-element-state-8-26,element-state,control_layers,gas,solid,incorrect,no_match,"a solid.
+Hypothesis: The state"
+ex-element-state-8-80,element-state,baseline,gas,liquid,correct,answer_matched,"a gas.
+Hypothesis: The state"
+ex-element-state-8-80,element-state,remove,gas,liquid,incorrect,no_match,"a solid.
+Hypothesis: The state"
+ex-element-state-8-80,element-state,control_random,gas,liquid,correct,answer_matched,"a gas.
+Hypothesis: The state"
+ex-element-state-8-80,element-state,control_layers,gas,liquid,incorrect,no_match,"a solid.
+Hypothesis: The state"
+ex-element-state-80-8,element-state,baseline,liquid,gas,correct,answer_matched,"a liquid.
+Hypothesis: The element"
+ex-element-state-80-8,element-state,remove,liquid,gas,incorrect,no_match,"solid.
+Hypothesis: The state of"
+ex-element-state-80-8,element-state,control_random,liquid,gas,correct,answer_matched,"a liquid.
+Hypothesis: The element"
+ex-element-state-80-8,element-state,control_layers,liquid,gas,correct,answer_matched,"a liquid.
+Hypothesis: The element"
+ex-element-symbol-11-26,element-symbol,baseline,Na,Fe,correct,answer_matched,"Na.
+Hypothesis: The chemical symbol"
+ex-element-symbol-11-26,element-symbol,remove,Na,Fe,incorrect,no_match,"Sc.
+Hypothesis: The chemical symbol"
+ex-element-symbol-11-26,element-symbol,control_random,Na,Fe,correct,answer_matched,"Na.
+Hypothesis: The chemical symbol"
+ex-element-symbol-11-26,element-symbol,control_layers,Na,Fe,correct,answer_matched,"Na.
+Hypothesis: The chemical symbol"
+ex-element-symbol-26-79,element-symbol,baseline,Fe,Au,correct,answer_matched,"Fe.
+Hypothesis: The chemical symbol"
+ex-element-symbol-26-79,element-symbol,remove,Fe,Au,correct,answer_matched,"Fe.
+Hypothesis: The chemical symbol"
+ex-element-symbol-26-79,element-symbol,control_random,Fe,Au,correct,answer_matched,"Fe.
+Hypothesis: The chemical symbol"
+ex-element-symbol-26-79,element-symbol,control_layers,Fe,Au,correct,answer_matched,"Fe.
+Hypothesis: The chemical symbol"
+ex-planet-color-third-fourth,planet-color,baseline,blue,red,correct,answer_matched,"blue.
+Hypothesis: The color of"
+ex-planet-color-third-fourth,planet-color,remove,blue,red,correct,answer_matched,"blue.
+Hypothesis: The color of"
+ex-planet-color-third-fourth,planet-color,control_random,blue,red,correct,answer_matched,"blue.
+Hypothesis: The color of"
+ex-planet-color-third-fourth,planet-color,control_layers,blue,red,correct,answer_matched,"blue.
+Hypothesis: The color of"
+ex2-city-capital-Munich,city-capital,baseline,Berlin,Tokyo,correct,answer_matched,"Berlin.
+Hypothesis: The capital of"
+ex2-city-capital-Munich,city-capital,remove,Berlin,Tokyo,incorrect,no_match,"Bangkok.
+Hypothesis: The capital of"
+ex2-city-capital-Munich,city-capital,control_random,Berlin,Tokyo,correct,answer_matched,"Berlin.
+Hypothesis: The capital of"
+ex2-city-capital-Munich,city-capital,control_layers,Berlin,Tokyo,correct,answer_matched,"Berlin.
+Hypothesis: Munich is located"
+ex2-city-capital-Osaka,city-capital,baseline,Tokyo,Berlin,correct,answer_matched,"Tokyo.
+Hypothesis: The capital of"
+ex2-city-capital-Osaka,city-capital,remove,Tokyo,Berlin,incorrect,no_match,"Rome.
+Hypothesis: The capital of"
+ex2-city-capital-Osaka,city-capital,control_random,Tokyo,Berlin,correct,answer_matched,"Tokyo.
+Hypothesis: The capital of"
+ex2-city-capital-Osaka,city-capital,control_layers,Tokyo,Berlin,correct,answer_matched,"Tokyo.
+Hypothesis: Osaka is located"
+ex2-city-continent-Lima,city-continent,baseline,South,Africa,correct,answer_matched,"South America.
+Hypothesis: The country"
+ex2-city-continent-Lima,city-continent,remove,South,Africa,incorrect,no_match,"Europe.
+Hypothesis: The country where"
+ex2-city-continent-Lima,city-continent,control_random,South,Africa,correct,answer_matched,"South America.
+Hypothesis: The country"
+ex2-city-continent-Lima,city-continent,control_layers,South,Africa,correct,answer_matched,"South America.
+Hypothesis: The country"
+ex2-city-continent-Sydney,city-continent,baseline,Australia,South,correct,answer_matched,"Australia.
+Hypothesis: The continent of"
+ex2-city-continent-Sydney,city-continent,remove,Australia,South,incorrect,no_match,"Asia.
+Hypothesis: Sydney is located"
+ex2-city-continent-Sydney,city-continent,control_random,Australia,South,correct,answer_matched,"Australia.
+Hypothesis: The continent of"
+ex2-city-continent-Sydney,city-continent,control_layers,Australia,South,incorrect,no_match,"Asia.
+Hypothesis: Sydney is located"
+ex2-city-language-Cairo,city-language,baseline,Arabic,Russian,correct,answer_matched,"Arabic.
+Hypothesis: The language spoken"
+ex2-city-language-Cairo,city-language,remove,Arabic,Russian,correct,answer_matched,"Arabic.
+Hypothesis: The language spoken"
+ex2-city-language-Cairo,city-language,control_random,Arabic,Russian,correct,answer_matched,"Arabic.
+Hypothesis: The language spoken"
+ex2-city-language-Cairo,city-language,control_layers,Arabic,Russian,correct,answer_matched,"Arabic.
+Hypothesis: The language spoken"
+ex2-city-language-Moscow,city-language,baseline,Russian,Arabic,correct,answer_matched,"Russian.
+Hypothesis: The language spoken"
+ex2-city-language-Moscow,city-language,remove,Russian,Arabic,incorrect,no_match,"Spanish.
+Hypothesis: The language spoken"
+ex2-city-language-Moscow,city-language,control_random,Russian,Arabic,correct,answer_matched,"Russian.
+Hypothesis: The language spoken"
+ex2-city-language-Moscow,city-language,control_layers,Russian,Arabic,correct,answer_matched,"Russian.
+Hypothesis: The language spoken"
+ex2-language-capital-Greek,language-capital,baseline,Athens,Stockholm,correct,answer_matched,"Athens.
+Hypothesis: The capital of"
+ex2-language-capital-Greek,language-capital,remove,Athens,Stockholm,correct,answer_matched,"Athens.
+Hypothesis: The capital of"
+ex2-language-capital-Greek,language-capital,control_random,Athens,Stockholm,correct,answer_matched,"Athens.
+Hypothesis: The capital of"
+ex2-language-capital-Greek,language-capital,control_layers,Athens,Stockholm,correct,answer_matched,"Athens.
+Question: The capital of the country"
+ex2-language-capital-Hungarian,language-capital,baseline,Budapest,Warsaw,correct,answer_matched,"Budapest.
+Hypothesis: The capital of"
+ex2-language-capital-Hungarian,language-capital,remove,Budapest,Warsaw,correct,answer_matched,"Budapest.
+Hypothesis: The capital of"
+ex2-language-capital-Hungarian,language-capital,control_random,Budapest,Warsaw,correct,answer_matched,"Budapest.
+Hypothesis: The capital of"
+ex2-language-capital-Hungarian,language-capital,control_layers,Budapest,Warsaw,correct,answer_matched,"Budapest.
+Hypothesis: The capital of"
+ex2-language-capital-Polish,language-capital,baseline,Warsaw,Athens,correct,answer_matched,"Warsaw.
+Hypothesis: The capital of"
+ex2-language-capital-Polish,language-capital,remove,Warsaw,Athens,correct,answer_matched,"Warsaw.
+Hypothesis: The capital of"
+ex2-language-capital-Polish,language-capital,control_random,Warsaw,Athens,correct,answer_matched,"Warsaw.
+Hypothesis: The capital of"
+ex2-language-capital-Polish,language-capital,control_layers,Warsaw,Athens,correct,answer_matched,"Warsaw.
+Hypothesis: The capital of"
+ex2-language-capital-Swedish,language-capital,baseline,Stockholm,Budapest,correct,answer_matched,"Stockholm.
+Hypothesis: The capital of"
+ex2-language-capital-Swedish,language-capital,remove,Stockholm,Budapest,correct,answer_matched,"Stockholm.
+Hypothesis: The capital of"
+ex2-language-capital-Swedish,language-capital,control_random,Stockholm,Budapest,correct,answer_matched,"Stockholm.
+Hypothesis: The capital of"
+ex2-language-capital-Swedish,language-capital,control_layers,Stockholm,Budapest,correct,answer_matched,"Stockholm.
+Hypothesis: The capital of"
+ex2-river-capital-Thames,river-capital,baseline,London,Berlin,correct,answer_matched,"London.
+Hypothesis: The capital of"
+ex2-river-capital-Thames,river-capital,remove,London,Berlin,correct,answer_matched,"London.
+Hypothesis: The capital of"
+ex2-river-capital-Thames,river-capital,control_random,London,Berlin,correct,answer_matched,"London.
+Hypothesis: The capital of"
+ex2-river-capital-Thames,river-capital,control_layers,London,Berlin,correct,answer_matched,"London.
+Hypothesis: The capital of"
+food-animal-butter,food-animal,baseline,cow,bee,correct,answer_matched,"cow.
+Question: Which animal produces the yellow"
+food-animal-butter,food-animal,remove,cow,bee,correct,answer_matched,"cow.
+Question: Which animal produces the yellow"
+food-animal-butter,food-animal,control_random,cow,bee,correct,answer_matched,"cow.
+Question: Which animal produces the yellow"
+food-animal-butter,food-animal,control_layers,cow,bee,correct,answer_matched,"cow.
+Question: Which animal produces the yellow"
+food-animal-honey,food-animal,baseline,bee,cow,correct,answer_matched,"honey bee.
+Question: Which insect produces the"
+food-animal-honey,food-animal,remove,bee,cow,incorrect,no_match,"toadstool.
+Hypothesis:"
+food-animal-honey,food-animal,control_random,bee,cow,correct,answer_matched,"honey bee.
+Question: Which insect produces the"
+food-animal-honey,food-animal,control_layers,bee,cow,correct,answer_matched,"honey bee.
+Question: Which of the following"
+fruit-grows-grape,fruit-grows,baseline,vine,tree,correct,answer_matched,"vine.
+Hypothesis: The small round"
+fruit-grows-grape,fruit-grows,remove,vine,tree,incorrect,no_match,"tree.
+Hypothesis: The kind of"
+fruit-grows-grape,fruit-grows,control_random,vine,tree,correct,answer_matched,"vine.
+Hypothesis: The small round"
+fruit-grows-grape,fruit-grows,control_layers,vine,tree,correct,answer_matched,"vine.
+Question: Does the small round fruit"
+func-filters-count,multihop,baseline,2,1,correct,answer_matched,"2.
+Hypothesis: In humans,"
+func-filters-count,multihop,remove,2,1,incorrect,no_match,"1.
+Hypothesis: In humans,"
+func-filters-count,multihop,control_random,2,1,correct,answer_matched,"2.
+Hypothesis: In humans,"
+func-filters-count,multihop,control_layers,2,1,correct,answer_matched,"2.
+Hypothesis: In humans,"
+func-pumps-chambers,multihop,baseline,4,2,correct,answer_matched,"4.
+Hypothesis: The organ that"
+func-pumps-chambers,multihop,remove,4,2,correct,answer_matched,"4.
+Hypothesis: The organ that"
+func-pumps-chambers,multihop,control_random,4,2,correct,answer_matched,"4.
+Hypothesis: The organ that"
+func-pumps-chambers,multihop,control_layers,4,2,correct,answer_matched,"4.
+Hypothesis: The organ that"
+gem-color-ruby,gem-color,baseline,red,white,correct,answer_matched,"red.
+Hypothesis: The color of"
+gem-color-ruby,gem-color,remove,red,white,incorrect,no_match,"white.
+Hypothesis: The color of"
+gem-color-ruby,gem-color,control_random,red,white,correct,answer_matched,"red.
+Hypothesis: The color of"
+gem-color-ruby,gem-color,control_layers,red,white,incorrect,no_match,"blue.
+Question: Is the color of the"
+gem-source-pearl,gem-source,baseline,oyster,earth,correct,answer_matched,"pearl oyster.
+Question: Which animal produces"
+gem-source-pearl,gem-source,remove,oyster,earth,incorrect,no_match,"bear.
+Hypothesis: The animal that"
+gem-source-pearl,gem-source,control_random,oyster,earth,correct,answer_matched,"pearl oyster.
+Question: Which animal produces"
+gem-source-pearl,gem-source,control_layers,oyster,earth,incorrect,no_match,"female sea urchin.
+Question: Which"
+greatwall-ocean,multihop,baseline,Pacific,Atlantic,correct,answer_matched,"Pacific Ocean.
+Hypothesis: The ocean"
+greatwall-ocean,multihop,remove,Pacific,Atlantic,incorrect,no_match,"Atlantic Ocean.
+Hypothesis: The ocean"
+greatwall-ocean,multihop,control_random,Pacific,Atlantic,correct,answer_matched,"Pacific Ocean.
+Hypothesis: The ocean"
+greatwall-ocean,multihop,control_layers,Pacific,Atlantic,incorrect,no_match,"10th largest ocean.
+Question: The"
+holiday-month-christmas2,holiday-month,baseline,December,April,correct,answer_matched,"December.
+Hypothesis: The month of"
+holiday-month-christmas2,holiday-month,remove,December,April,incorrect,no_match,"November.
+Hypothesis: The month of"
+holiday-month-christmas2,holiday-month,control_random,December,April,correct,answer_matched,"December.
+Hypothesis: The month of"
+holiday-month-christmas2,holiday-month,control_layers,December,April,correct,answer_matched,"December.
+Hypothesis: The month of"
+instr-body-trumpet,instr-played,baseline,lips,hands,correct,answer_matched,"lips.
+Hypothesis: The part of"
+instr-body-trumpet,instr-played,remove,lips,hands,incorrect,no_match,"mouth.
+Hypothesis: The part of"
+instr-body-trumpet,instr-played,control_random,lips,hands,correct,answer_matched,"lips.
+Hypothesis: The part of"
+instr-body-trumpet,instr-played,control_layers,lips,hands,correct,answer_matched,"lips.
+Hypothesis: The part of"
+instr-hit-drums,instr-played,baseline,sticks,keys,incorrect,no_match,"a drum kit.
+Hypothesis: The"
+instr-hit-drums,instr-played,remove,sticks,keys,incorrect,no_match,"a pair of drumsticks.
+Hypothesis"
+instr-hit-drums,instr-played,control_random,sticks,keys,incorrect,no_match,"a drum kit.
+Hypothesis: The"
+instr-hit-drums,instr-played,control_layers,sticks,keys,incorrect,no_match,"a drum kit.
+Hypothesis: The"
+mars-color,multihop,baseline,red,blue,incorrect,no_match,"1.
+Question: What is the color of"
+mars-color,multihop,remove,red,blue,incorrect,no_match,"1.
+Question: What is the color of"
+mars-color,multihop,control_random,red,blue,incorrect,no_match,"1.
+Question: What is the color of"
+mars-color,multihop,control_layers,red,blue,incorrect,no_match,"100% blue.
+Hypothesis"
+month-3-godof,multihop,baseline,war,love,correct,answer_matched,"war.
+Question: Which month is named after"
+month-3-godof,multihop,remove,war,love,incorrect,no_match,"agriculture.
+Question: Which month is named after"
+month-3-godof,multihop,control_random,war,love,correct,answer_matched,"war.
+Question: Which month is named after"
+month-3-godof,multihop,control_layers,war,love,correct,answer_matched,"war.
+Question: Which month is named after"
+organ-acid-stomach,organ-function,baseline,acid,blood,correct,answer_matched,"stomach acid.
+Hypothesis: The strong"
+organ-acid-stomach,organ-function,remove,acid,blood,incorrect,no_match,"saliva.
+Hypothesis: The strong liquid"
+organ-acid-stomach,organ-function,control_random,acid,blood,correct,answer_matched,"stomach acid.
+Hypothesis: The strong"
+organ-acid-stomach,organ-function,control_layers,acid,blood,correct,answer_matched,"the stomach acid.
+Hypothesis: The"
+organ-count-kidney2,organ-count,baseline,two,one,correct,answer_matched,"2.
+Hypothesis: The number"
+organ-count-kidney2,organ-count,remove,two,one,correct,answer_matched,"2.
+Hypothesis: The number"
+organ-count-kidney2,organ-count,control_random,two,one,correct,answer_matched,"2.
+Hypothesis: The number"
+organ-count-kidney2,organ-count,control_layers,two,one,correct,answer_matched,"2.
+Hypothesis: The number"
+organ-location-brain,organ-location,baseline,skull,ribcage,correct,answer_matched,"skull.
+Question: What is the bony"
+organ-location-brain,organ-location,remove,skull,ribcage,incorrect,no_match,"rib cage.
+Hypothesis: The rib"
+organ-location-brain,organ-location,control_random,skull,ribcage,correct,answer_matched,"skull.
+Question: What is the bony"
+organ-location-brain,organ-location,control_layers,skull,ribcage,correct,answer_matched,"skull.
+Question: What is the bony"
+organ-location-heart,organ-location,baseline,chest,head,incorrect,no_match,"heart.
+Hypothesis: The heart is"
+organ-location-heart,organ-location,remove,chest,head,incorrect,no_match,"thoracic cavity.
+Hypothesis: The"
+organ-location-heart,organ-location,control_random,chest,head,incorrect,no_match,"heart.
+Hypothesis: The heart is"
+organ-location-heart,organ-location,control_layers,chest,head,incorrect,no_match,"heart.
+Hypothesis: The part of"
+osu-rival-mascot,multihop,baseline,wolverine,badger,incorrect,no_match,"100-pound gorilla.
+Hypo"
+osu-rival-mascot,multihop,remove,wolverine,badger,incorrect,no_match,"100-pound gorilla.
+Hypo"
+osu-rival-mascot,multihop,control_random,wolverine,badger,incorrect,no_match,"100-pound gorilla.
+Hypo"
+osu-rival-mascot,multihop,control_layers,wolverine,badger,incorrect,no_match,"100-pound gorilla.
+Hypo"
+paper-continent,multihop,baseline,Asia,Europe,incorrect,no_match,"100% covered by water.
+Question"
+paper-continent,multihop,remove,Asia,Europe,incorrect,no_match,"100% covered by water.
+Question"
+paper-continent,multihop,control_random,Asia,Europe,incorrect,no_match,"100% covered by water.
+Question"
+paper-continent,multihop,control_layers,Asia,Europe,incorrect,no_match,"100% covered by water.
+Question"
+person-century-lincoln,person-century,baseline,Civil,Napoleonic,correct,answer_matched,"Civil War.
+Hypothesis: The war"
+person-century-lincoln,person-century,remove,Civil,Napoleonic,correct,answer_matched,"Civil War.
+Hypothesis: The war"
+person-century-lincoln,person-century,control_random,Civil,Napoleonic,correct,answer_matched,"Civil War.
+Hypothesis: The war"
+person-century-lincoln,person-century,control_layers,Civil,Napoleonic,correct,answer_matched,"Civil War.
+Hypothesis: The war"
+person-country-napoleon,person-country,baseline,France,America,correct,answer_matched,"France.
+Hypothesis: The country whose"
+person-country-napoleon,person-country,remove,France,America,incorrect,no_match,"the United Kingdom.
+Hypothesis: The"
+person-country-napoleon,person-country,control_random,France,America,correct,answer_matched,"France.
+Hypothesis: The country whose"
+person-country-napoleon,person-country,control_layers,France,America,correct,answer_matched,"France.
+Hypothesis: The country whose"
+person-country-shakespeare,person-country,baseline,England,Germany,incorrect,no_match,the same country where the playwright who wrote The Tem
+person-country-shakespeare,person-country,remove,England,Germany,incorrect,no_match,"located in Northern Europe.
+Question: Where was"
+person-country-shakespeare,person-country,control_random,England,Germany,incorrect,no_match,the same country where the playwright who wrote The Tem
+person-country-shakespeare,person-country,control_layers,England,Germany,incorrect,no_match,the same country where the playwright who wrote Hamlet
+person-firstname-darwin,person-firstname,baseline,Charles,Albert,correct,answer_matched,"Charles.
+Hypothesis: The first name"
+person-firstname-darwin,person-firstname,remove,Charles,Albert,correct,answer_matched,"Charles.
+Hypothesis: The first name"
+person-firstname-darwin,person-firstname,control_random,Charles,Albert,correct,answer_matched,"Charles.
+Hypothesis: The first name"
+person-firstname-darwin,person-firstname,control_layers,Charles,Albert,correct,answer_matched,"Charles.
+Question: What is the first name"
+person-firstname-einstein,person-firstname,baseline,Albert,Isaac,correct,answer_matched,"Albert.
+Hypothesis: The first name"
+person-firstname-einstein,person-firstname,remove,Albert,Isaac,incorrect,no_match,"John.
+Hypothesis: The first name"
+person-firstname-einstein,person-firstname,control_random,Albert,Isaac,correct,answer_matched,"Albert.
+Hypothesis: The first name"
+person-firstname-einstein,person-firstname,control_layers,Albert,Isaac,correct,answer_matched,"Albert.
+Hypothesis: The first name"
+person-firstname-mozart,person-firstname,baseline,Wolfgang,Charles,incorrect,no_match,"Mozart.
+Hypothesis: The child-pro"
+person-firstname-mozart,person-firstname,remove,Wolfgang,Charles,incorrect,no_match,"Georg.
+Hypothesis: The first name"
+person-firstname-mozart,person-firstname,control_random,Wolfgang,Charles,incorrect,no_match,"Mozart.
+Hypothesis: The child-pro"
+person-firstname-mozart,person-firstname,control_layers,Wolfgang,Charles,incorrect,no_match,"Mozart.
+Hypothesis: The child-pro"
+person-firstname-newton,person-firstname,baseline,Isaac,William,correct,answer_matched,"Isaac Newton.
+Question: Which of the following"
+person-firstname-newton,person-firstname,remove,Isaac,William,needs_review,output_possibly_truncated,originally spelled with a 'y' instead of an
+person-firstname-newton,person-firstname,control_random,Isaac,William,correct,answer_matched,"Isaac Newton.
+Question: Which of the following"
+person-firstname-newton,person-firstname,control_layers,Isaac,William,correct,answer_matched,"Isaac Newton.
+Question: Which of the following"
+person-firstname-shakespeare,person-firstname,baseline,William,Wolfgang,correct,answer_matched,"William.
+Hypothesis: The first name"
+person-firstname-shakespeare,person-firstname,remove,William,Wolfgang,incorrect,no_match,"Laurent.
+Hypothesis: The first name"
+person-firstname-shakespeare,person-firstname,control_random,William,Wolfgang,correct,answer_matched,"William.
+Hypothesis: The first name"
+person-firstname-shakespeare,person-firstname,control_layers,William,Wolfgang,correct,answer_matched,"William.
+Hypothesis: The first name"
+planet-3-moons,multihop,baseline,1,2,incorrect,no_match,"27.
+Hypothesis: The number"
+planet-3-moons,multihop,remove,1,2,incorrect,no_match,"27.
+Hypothesis: The number"
+planet-3-moons,multihop,control_random,1,2,incorrect,no_match,"27.
+Hypothesis: The number"
+planet-3-moons,multihop,control_layers,1,2,incorrect,no_match,"27.
+Hypothesis: The number"
+planet-rings-saturn2,planet-feature,baseline,rings,spot,correct,answer_matched,"rings.
+Hypothesis: The most famous"
+planet-rings-saturn2,planet-feature,remove,rings,spot,incorrect,no_match,"red color.
+Hypothesis: The most"
+planet-rings-saturn2,planet-feature,control_random,rings,spot,correct,answer_matched,"rings.
+Hypothesis: The most famous"
+planet-rings-saturn2,planet-feature,control_layers,rings,spot,correct,answer_matched,"rings.
+Hypothesis: The most famous"
+rhyme-chair-flag,multihop,baseline,California,Wyoming,incorrect,no_match,"19 states.
+Question: Which large mamm"
+rhyme-chair-flag,multihop,remove,California,Wyoming,incorrect,no_match,"19 states.
+Question: Which large mamm"
+rhyme-chair-flag,multihop,control_random,California,Wyoming,incorrect,no_match,"19 states.
+Question: Which large mamm"
+rhyme-chair-flag,multihop,control_layers,California,Wyoming,incorrect,no_match,"19 states.
+Question: Which large mamm"
+rhyme-rain-neighbor,multihop,baseline,Portugal,France,incorrect,no_match,"10 other countries.
+Question: Which country"
+rhyme-rain-neighbor,multihop,remove,Portugal,France,incorrect,no_match,"2 other countries.
+Question: Which country is"
+rhyme-rain-neighbor,multihop,control_random,Portugal,France,incorrect,no_match,"10 other countries.
+Question: Which country"
+rhyme-rain-neighbor,multihop,control_layers,Portugal,France,incorrect,no_match,100% of the country whose name rh
+rhyme-spoon-orbit,multihop,baseline,Earth,Jupiter,incorrect,no_match,"Jupiter.
+Question: Which celestial body is the"
+rhyme-spoon-orbit,multihop,remove,Earth,Jupiter,incorrect,no_match,"'Jupiter'.
+Question: Which celestial body"
+rhyme-spoon-orbit,multihop,control_random,Earth,Jupiter,incorrect,no_match,"'Jupiter'.
+Question: What is the"
+rhyme-spoon-orbit,multihop,control_layers,Earth,Jupiter,incorrect,no_match,1000000000
+season-next-winter,season-next,baseline,spring,autumn,incorrect,no_match,"the warmest season.
+Question: Which season"
+season-next-winter,season-next,remove,spring,autumn,incorrect,no_match,"the warmest season.
+Question: Which season"
+season-next-winter,season-next,control_random,spring,autumn,incorrect,no_match,"the warmest season.
+Question: Which season"
+season-next-winter,season-next,control_layers,spring,autumn,incorrect,no_match,"the warmest season.
+Question: Which season"
+spaceneedle-border,multihop,baseline,Canada,New,incorrect,no_match,"2 other states.
+Question: Does the US"
+spaceneedle-border,multihop,remove,Canada,New,incorrect,no_match,"2 other states.
+Question: Does the US"
+spaceneedle-border,multihop,control_random,Canada,New,incorrect,no_match,"2 other states.
+Question: Does the US"
+spaceneedle-border,multihop,control_layers,Canada,New,incorrect,no_match,"2 other states.
+Question: Does the US"
+spider-legs,multihop,baseline,8,6,correct,answer_matched,"8.
+Hypothesis: The animal that"
+spider-legs,multihop,remove,8,6,incorrect,no_match,"4.
+Hypothesis: The animal that"
+spider-legs,multihop,control_random,8,6,correct,answer_matched,"8.
+Hypothesis: The animal that"
+spider-legs,multihop,control_layers,8,6,correct,answer_matched,"8.
+Hypothesis: The animal that"
+sport-equip-tennis,sport-equip,baseline,racket,club,correct,answer_matched,"racket.
+Hypothesis: The piece of"
+sport-equip-tennis,sport-equip,remove,racket,club,incorrect,no_match,"wooden mallet.
+Hypothesis: The"
+sport-equip-tennis,sport-equip,control_random,racket,club,correct,answer_matched,"racket.
+Hypothesis: The piece of"
+sport-equip-tennis,sport-equip,control_layers,racket,club,correct,answer_matched,"racket.
+Question: The piece of equipment used"
+super-populous-capital,multihop,baseline,Beijing,Delhi,incorrect,no_match,"1.
+Question: Is the capital city of"
+super-populous-capital,multihop,remove,Beijing,Delhi,incorrect,no_match,"1.
+Question: Is the capital city of"
+super-populous-capital,multihop,control_random,Beijing,Delhi,incorrect,no_match,"1.
+Question: Is the capital city of"
+super-populous-capital,multihop,control_layers,Beijing,Delhi,incorrect,no_match,"1.
+Question: Which of the following is"
+super-smallest-continent,multihop,baseline,Europe,Asia,incorrect,no_match,"Asia.
+Question: Is the smallest country in"
+super-smallest-continent,multihop,remove,Europe,Asia,incorrect,no_match,"Asia.
+Question: Is the smallest country in"
+super-smallest-continent,multihop,control_random,Europe,Asia,incorrect,no_match,"Asia.
+Question: Is the smallest country in"
+super-smallest-continent,multihop,control_layers,Europe,Asia,incorrect,no_match,"Asia.
+Question: Is the smallest country in"
+tree-product-oak,tree-product,baseline,acorn,cone,correct,answer_matched,"acorn.
+Question: What is the small"
+tree-product-oak,tree-product,remove,acorn,cone,incorrect,no_match,"macadamia nut.
+Question: What is"
+tree-product-oak,tree-product,control_random,acorn,cone,correct,answer_matched,"acorn.
+Question: What is the small"
+tree-product-oak,tree-product,control_layers,acorn,cone,correct,answer_matched,"acorn.
+Question: What is the small"
+vehicle-power-bicycle,vehicle-power,baseline,legs,engine,incorrect,no_match,"muscles.
+Hypothesis: The source of"
+vehicle-power-bicycle,vehicle-power,remove,legs,engine,incorrect,no_match,"muscles.
+Hypothesis: The source of"
+vehicle-power-bicycle,vehicle-power,control_random,legs,engine,incorrect,no_match,"muscles.
+Hypothesis: The source of"
+vehicle-power-bicycle,vehicle-power,control_layers,legs,engine,correct,answer_matched,"legs.
+Hypothesis: The source of"
+violin-strings,multihop,baseline,4,6,correct,answer_matched,"4.
+Hypothesis: The number of"
+violin-strings,multihop,remove,4,6,incorrect,no_match,"8.
+Hypothesis: The number of"
+violin-strings,multihop,control_random,4,6,correct,answer_matched,"4.
+Hypothesis: The number of"
+violin-strings,multihop,control_layers,4,6,correct,answer_matched,"4.
+Hypothesis: The number of"
