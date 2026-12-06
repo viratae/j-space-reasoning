@@ -8,7 +8,10 @@ How an edit works
 For a word W and a layer L, the "lens direction" is d = normalize(J_L^T @ u_W),
 where u_W is W's row of the model's unembedding matrix and J_L is the lens matrix
 for layer L. Pushing the residual stream along d makes the lens (and the model)
-lean toward W. This is the same direction the repo's experiments use.
+lean toward W. The final norm's scale (gamma) is folded in, since the logit for W
+really follows (gamma * u_W). Note: the paper's probe-swap experiment used a
+linear-probe direction instead; this lens direction is the one its
+verbal-introspection experiment uses.
 
 At every layer in the band, and every prompt token:
   swap A->B      h = h - c*dA + c*dB      (c = how much A is there, h . dA, floored at 0)
@@ -26,7 +29,6 @@ from __future__ import annotations
 import argparse
 import csv
 import json
-import random
 import re
 from contextlib import contextmanager
 
@@ -50,12 +52,14 @@ class JSpaceEditor:
         self.lens = lens
         self.tok = model.tokenizer
         self.band = band
-        self.device = model.input_device if hasattr(model, "input_device") else "cpu"
         self.unembed_w = self._find_unembed_weight()
         self._dir_cache: dict[tuple[str, int], torch.Tensor] = {}
+        self._J_cache: dict[int, torch.Tensor] = {}
         self._rand_cache: dict[tuple[int, int], torch.Tensor] = {}
         self.seed = seed
+        self.gamma = self._final_norm_scale()
         self.mean_norm = self._mean_residual_norms()
+        self._warned: set[str] = set()
 
     # ---------- setup helpers ----------
     def _find_unembed_weight(self) -> torch.Tensor:
@@ -63,29 +67,53 @@ class JSpaceEditor:
         return head.weight  # [vocab, d_model]
 
     @torch.no_grad()
+    def _final_norm_scale(self) -> torch.Tensor:
+        """Per-dimension scale of the final RMSNorm, found by normalizing a vector
+        of ones (RMS = 1). RMSNorm models only (gamma = w for Llama/Gemma-style,
+        1 + w for Qwen3.5). LayerNorm models (GPT-2, Pythia, Phi) use the weight directly."""
+        norm = getattr(self.model, "_final_norm", None)
+        d = self.unembed_w.shape[1]
+        if norm is None:
+            return torch.ones(d, device=self.unembed_w.device)
+        if isinstance(norm, torch.nn.LayerNorm):
+            return norm.weight.float().to(self.unembed_w.device)
+        w = next(norm.parameters(), None)
+        ones = torch.ones(1, d, dtype=w.dtype if w is not None else torch.float32,
+                          device=w.device if w is not None else self.unembed_w.device)
+        return norm(ones)[0].float().to(self.unembed_w.device)
+
+    @torch.no_grad()
     def _mean_residual_norms(self) -> dict[int, float]:
-        totals = {l: 0.0 for l in self.band}
+        """Average residual norm per layer (all layers), skipping token 0,
+        which usually has a much larger norm than the rest."""
+        all_layers = list(range(self.model.n_layers))
+        totals = {l: 0.0 for l in all_layers}
         count = 0
         for p in NEUTRAL_PROMPTS:
             ids = self.model.encode(p)
-            with ActivationRecorder(self.model.layers, at=self.band) as rec:
+            with ActivationRecorder(self.model.layers, at=all_layers) as rec:
                 self.model.forward(ids)
-            for l in self.band:
-                totals[l] += rec.activations[l][0].float().norm(dim=-1).mean().item()
+            for l in all_layers:
+                totals[l] += rec.activations[l][0, 1:].float().norm(dim=-1).mean().item()
             count += 1
-        return {l: totals[l] / count for l in self.band}
+        return {l: totals[l] / count for l in all_layers}
 
     def token_id(self, word: str) -> int:
         """First token of ' word' (with a leading space, how it appears mid-sentence)."""
         ids = self.tok.encode(" " + word.strip(), add_special_tokens=False)
+        if len(ids) > 1 and word not in self._warned:
+            self._warned.add(word)
+            print(f"  warning: '{word}' is {len(ids)} tokens; steering uses only the first piece")
         return ids[0]
 
     def direction(self, word: str, layer: int) -> torch.Tensor:
         key = (word, layer)
         if key not in self._dir_cache:
             u = self.unembed_w[self.token_id(word)].float()
-            J = self.lens.jacobians[layer].to(u.device)
-            d = J.T @ u
+            if layer not in self._J_cache:
+                self._J_cache[layer] = self.lens.jacobians[layer].to(u.device)
+            J = self._J_cache[layer]
+            d = J.T @ (self.gamma.to(u.device) * u)
             self._dir_cache[key] = d / d.norm()
         return self._dir_cache[key]
 
@@ -127,7 +155,7 @@ class JSpaceEditor:
         first n_prompt_tokens positions at each layer in `layers` (default: band)."""
         handles = []
         if edit is not None:
-            for layer in layers or self.band:
+            for layer in (self.band if layers is None else layers):
                 fn = self._edit_fn(edit, layer)
 
                 def hook(module, inputs, output, fn=fn):
@@ -180,19 +208,34 @@ NUMBER_WORDS = {"one": "1", "two": "2", "three": "3", "four": "4", "five": "5", 
                 "seven": "7", "eight": "8", "nine": "9", "ten": "10", "eleven": "11", "twelve": "12"}
 
 
+def _clean(s: str) -> str:
+    """Lowercase, first line only, drop punctuation and a leading a/an/the,
+    collapse spaces, and turn number words into digits."""
+    s = s.strip().lower().split("\n")[0]
+    s = re.sub(r"[^\w\s]", "", s)          # 'Washington, D.C.' -> 'washington dc'
+    s = re.sub(r"\s+", " ", s).strip()
+    s = re.sub(r"^(a|an|the) ", "", s)
+    return " ".join(NUMBER_WORDS.get(w, w) for w in s.split(" "))
+
+
 def matches(continuation: str, answer: str) -> bool:
     """True if the model's continuation starts with the answer.
-    Ignores a leading a/an/the and treats '8' and 'eight' as the same."""
-    text = continuation.strip().lower().split("\n")[0]
-    text = re.sub(r"^(a|an|the)\s+", "", text)
-    ans = answer.strip().lower()
-    ans = NUMBER_WORDS.get(ans, ans)
-    first = re.split(r"[\s.,;:!?\"')]+", text)[0] if text else ""
-    first = NUMBER_WORDS.get(first, first)
-    return text.startswith(ans) or first == ans
+    Ignores case, punctuation, a leading a/an/the, and '8' vs 'eight'.
+    Several accepted answers can be given separated by '|', e.g. 'yuan|renminbi'."""
+    text = _clean(continuation)
+    for alt in answer.split("|"):
+        ans = _clean(alt)
+        if not ans:
+            continue
+        for form in (ans, ans + "s", ans + "es"):   # 'shells' counts for 'shell'
+            if text == form or text.startswith(form + " "):
+                return True
+    return False
 
 
 def run_swap_experiment(editor: JSpaceEditor, items: list[dict], control_layers: list[int]):
+    if not items:
+        raise ValueError("no items to run")
     rows = []
     for i, it in enumerate(items):
         p, a, b = it["prompt"], it["intermediate"], it["swap_to"]
@@ -272,8 +315,10 @@ def main():
     else:
         lo, hi = round(0.5 * n), round(0.8 * n)
     band = [l for l in range(lo, hi + 1) if l in lens.source_layers]
+    assert band, f"band {lo}-{hi} has no layers in the lens (fitted: {lens.source_layers})"
     clo, chi = map(int, args.control_band.split("-"))
     control = [l for l in range(clo, chi + 1) if l in lens.source_layers]
+    assert control, f"control band {clo}-{chi} has no layers in the lens (fitted: {lens.source_layers})"
     print(f"{model}  band={band}  control_layers={control}")
 
     data = json.load(open(args.items))
