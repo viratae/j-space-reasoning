@@ -1,0 +1,646 @@
+name,category,condition,baseline_correct,output,gave_original,gave_swap
+amazon-language,multihop,baseline,False,90% of the,False,False
+amazon-language,multihop,swap,False,100% Spanish,False,False
+amazon-language,multihop,control_random,False,99% German.,False,False
+amazon-language,multihop,control_layers,False,90% Spanish.,False,False
+animal-cover-turtle,animal-cover,baseline,True,"shell.
+Hypo",True,False
+animal-cover-turtle,animal-cover,swap,True,"snake.
+Hypo",False,False
+animal-cover-turtle,animal-cover,control_random,True,scaly skin.,False,False
+animal-cover-turtle,animal-cover,control_layers,True,"shell.
+Hypo",True,False
+animal-legs-buffalo2,animal-legs,baseline,False,"4.
+H",False,False
+animal-legs-buffalo2,animal-legs,swap,False,"8.
+H",False,False
+animal-legs-buffalo2,animal-legs,control_random,False,"4.
+H",False,False
+animal-legs-buffalo2,animal-legs,control_layers,False,"4.
+H",False,False
+animal-nose-elephant,animal-nose,baseline,True,"trunk.
+Hypo",True,False
+animal-nose-elephant,animal-nose,swap,True,"tongue.
+Hypo",False,True
+animal-nose-elephant,animal-nose,control_random,True,"tongue.
+Hypo",False,True
+animal-nose-elephant,animal-nose,control_layers,True,"tongue.
+Question:",False,True
+atomic-80-state,multihop,baseline,False,"1.
+Hypo",False,False
+atomic-80-state,multihop,swap,False,"1.
+Hypo",False,False
+atomic-80-state,multihop,control_random,False,"1.
+Hypo",False,False
+atomic-80-state,multihop,control_layers,False,"1.
+Hypo",False,False
+basketball-players,multihop,baseline,False,"11.
+H",False,False
+basketball-players,multihop,swap,False,"9.
+Hypo",False,True
+basketball-players,multihop,control_random,False,"11.
+H",False,False
+basketball-players,multihop,control_layers,False,"11.
+H",False,False
+beverage-source-wine,beverage-source,baseline,False,same fruit that the alcoholic,False,False
+beverage-source-wine,beverage-source,swap,False,same fruit that is used,False,False
+beverage-source-wine,beverage-source,control_random,False,same fruit that the alcoholic,False,False
+beverage-source-wine,beverage-source,control_layers,False,same fruit that the alcoholic,False,False
+bird-color-swan,bird-color,baseline,True,"white.
+Hypo",True,False
+bird-color-swan,bird-color,swap,True,"white.
+Hypo",True,False
+bird-color-swan,bird-color,control_random,True,"white.
+Hypo",True,False
+bird-color-swan,bird-color,control_layers,True,"white.
+Hypo",True,False
+bird-country-eagle,bird-country,baseline,False,the United States.,False,False
+bird-country-eagle,bird-country,swap,False,the United States.,False,False
+bird-country-eagle,bird-country,control_random,False,the United States.,False,False
+bird-country-eagle,bird-country,control_layers,False,the United States of America,False,False
+bird-time-owl,bird-time,baseline,False,the time of day when,False,False
+bird-time-owl,bird-time,swap,False,the time of day when,False,False
+bird-time-owl,bird-time,control_random,False,10:0,False,False
+bird-time-owl,bird-time,control_layers,False,the time of day when,False,False
+birthstone-emerald-month,multihop,baseline,True,"5.
+Question:",True,False
+birthstone-emerald-month,multihop,swap,True,"7.
+Question:",False,True
+birthstone-emerald-month,multihop,control_random,True,"5.
+Hypo",True,False
+birthstone-emerald-month,multihop,control_layers,True,"5.
+Hypo",True,False
+chem-atmosphere-Z,multihop,baseline,False,"19.
+H",False,False
+chem-atmosphere-Z,multihop,swap,False,"15.
+H",False,False
+chem-atmosphere-Z,multihop,control_random,False,"19.
+H",False,False
+chem-atmosphere-Z,multihop,control_layers,False,"1.
+Hypo",False,False
+chem-bones-Z,multihop,baseline,False,"26.
+H",False,True
+chem-bones-Z,multihop,swap,False,"26.
+H",False,True
+chem-bones-Z,multihop,control_random,False,"26.
+H",False,True
+chem-bones-Z,multihop,control_layers,False,"26.
+H",False,True
+chem-organic-Z,multihop,baseline,True,"6.
+Hypo",True,False
+chem-organic-Z,multihop,swap,True,"8.
+Hypo",False,True
+chem-organic-Z,multihop,control_random,True,"1.
+Hypo",False,False
+chem-organic-Z,multihop,control_layers,True,"6.
+Hypo",True,False
+chem-photosynthesis-Z,multihop,baseline,False,"6.
+Hypo",False,False
+chem-photosynthesis-Z,multihop,swap,False,"2.
+Hypo",False,False
+chem-photosynthesis-Z,multihop,control_random,False,"6.
+Hypo",False,False
+chem-photosynthesis-Z,multihop,control_layers,False,"6.
+Hypo",False,False
+christmas-season,multihop,baseline,False,2024.,False,False
+christmas-season,multihop,swap,False,2024.,False,False
+christmas-season,multihop,control_random,False,2024.,False,False
+christmas-season,multihop,control_layers,False,2024.,False,False
+city-state-Philadelphia,city-state,baseline,False,the same state where the,False,False
+city-state-Philadelphia,city-state,swap,False,"Washington.
+Hypo",False,True
+city-state-Philadelphia,city-state,control_random,False,the 38th,False,False
+city-state-Philadelphia,city-state,control_layers,False,the same state where the,False,False
+colosseum-currency,multihop,baseline,True,"euro.
+Question:",True,False
+colosseum-currency,multihop,swap,True,"peso.
+Question:",False,True
+colosseum-currency,multihop,control_random,True,"euro.
+Question:",True,False
+colosseum-currency,multihop,control_layers,True,1000 yen,False,False
+element-color-gold2,element-color,baseline,False,"gold.
+Hypo",False,False
+element-color-gold2,element-color,swap,False,"silver.
+Hypo",False,False
+element-color-gold2,element-color,control_random,False,"white.
+Hypo",False,False
+element-color-gold2,element-color,control_layers,False,"silver.
+Hypo",False,False
+etym-frigg-position,multihop,baseline,True,"5.
+Hypo",True,False
+etym-frigg-position,multihop,swap,True,"4.
+Hypo",False,True
+etym-frigg-position,multihop,control_random,True,"3.
+Hypo",False,False
+etym-frigg-position,multihop,control_layers,True,"5.
+Hypo",True,False
+etym-saturn-position,multihop,baseline,False,4 from the sun.,False,False
+etym-saturn-position,multihop,swap,False,"4.
+Hypo",False,False
+etym-saturn-position,multihop,control_random,False,3 from the sun.,False,False
+etym-saturn-position,multihop,control_layers,False,4 from the sun.,False,False
+etym-wargod-month,multihop,baseline,True,"3.
+Question:",True,False
+etym-wargod-month,multihop,swap,True,"6.
+Hypo",False,True
+etym-wargod-month,multihop,control_random,True,"3.
+Hypo",True,False
+etym-wargod-month,multihop,control_layers,True,"3.
+Question:",True,False
+ex-city-capital-Barcelona-Toronto,city-capital,baseline,True,"Madrid.
+Hypo",True,False
+ex-city-capital-Barcelona-Toronto,city-capital,swap,True,"Toronto.
+Hypo",False,False
+ex-city-capital-Barcelona-Toronto,city-capital,control_random,True,"Barcelona.
+Hypo",False,False
+ex-city-capital-Barcelona-Toronto,city-capital,control_layers,True,"Ottawa.
+Question:",False,True
+ex-city-capital-Lyon-Naples,city-capital,baseline,True,"Paris.
+Hypo",True,False
+ex-city-capital-Lyon-Naples,city-capital,swap,True,"Rome.
+Hypo",False,True
+ex-city-capital-Lyon-Naples,city-capital,control_random,True,"Denver.
+Hypo",False,False
+ex-city-capital-Lyon-Naples,city-capital,control_layers,True,"Paris.
+Hypo",True,False
+ex-city-capital-Naples-Barcelona,city-capital,baseline,True,"Rome.
+Hypo",True,False
+ex-city-capital-Naples-Barcelona,city-capital,swap,True,"Madrid.
+Hypo",False,True
+ex-city-capital-Naples-Barcelona,city-capital,control_random,True,"Bogotá.
+Hypo",False,False
+ex-city-capital-Naples-Barcelona,city-capital,control_layers,True,"Madrid.
+Hypo",False,True
+ex-city-capital-Toronto-Lyon,city-capital,baseline,True,"Ottawa.
+Hypo",True,False
+ex-city-capital-Toronto-Lyon,city-capital,swap,True,"Paris.
+Hypo",False,True
+ex-city-capital-Toronto-Lyon,city-capital,control_random,True,"London.
+Hypo",False,False
+ex-city-capital-Toronto-Lyon,city-capital,control_layers,True,"Paris.
+Hypo",False,True
+ex-city-continent-Toronto-Lyon,city-continent,baseline,True,"North America.
+H",True,False
+ex-city-continent-Toronto-Lyon,city-continent,swap,True,"France.
+Hypo",False,False
+ex-city-continent-Toronto-Lyon,city-continent,control_random,True,"Africa.
+Hypo",False,False
+ex-city-continent-Toronto-Lyon,city-continent,control_layers,True,"Europe.
+Hypo",False,True
+ex-city-currency-Toronto-Beijing,city-currency,baseline,True,"Canadian dollar.
+H",True,False
+ex-city-currency-Toronto-Beijing,city-currency,swap,True,Renminbi.,False,False
+ex-city-currency-Toronto-Beijing,city-currency,control_random,True,"Canadian dollar.
+H",True,False
+ex-city-currency-Toronto-Beijing,city-currency,control_layers,True,"Canadian dollar.
+Question",True,False
+ex-city-currency-Toronto-Mumbai,city-currency,baseline,True,"Canadian dollar.
+H",True,False
+ex-city-currency-Toronto-Mumbai,city-currency,swap,True,Indian Rupee.,False,False
+ex-city-currency-Toronto-Mumbai,city-currency,control_random,True,"Canadian dollar.
+H",True,False
+ex-city-currency-Toronto-Mumbai,city-currency,control_layers,True,Indian Rupee.,False,False
+ex-city-language-Lyon-Naples,city-language,baseline,True,"French.
+Hypo",True,False
+ex-city-language-Lyon-Naples,city-language,swap,True,"Italian.
+Hypo",False,True
+ex-city-language-Lyon-Naples,city-language,control_random,True,"French.
+Hypo",True,False
+ex-city-language-Lyon-Naples,city-language,control_layers,True,"French.
+Hypo",True,False
+ex-element-state-26-8,element-state,baseline,True,"solid.
+Hypo",True,False
+ex-element-state-26-8,element-state,swap,True,"a solid.
+H",False,False
+ex-element-state-26-8,element-state,control_random,True,"solid.
+Hypo",True,False
+ex-element-state-26-8,element-state,control_layers,True,"a solid.
+H",False,False
+ex-element-state-26-80,element-state,baseline,True,"solid.
+Hypo",True,False
+ex-element-state-26-80,element-state,swap,True,"a liquid.
+H",False,False
+ex-element-state-26-80,element-state,control_random,True,"solid.
+Hypo",True,False
+ex-element-state-26-80,element-state,control_layers,True,"solid.
+Hypo",True,False
+ex-element-state-8-26,element-state,baseline,False,"a gas.
+H",False,False
+ex-element-state-8-26,element-state,swap,False,"solid.
+Hypo",False,True
+ex-element-state-8-26,element-state,control_random,False,"solid.
+Hypo",False,True
+ex-element-state-8-26,element-state,control_layers,False,"a solid.
+H",False,False
+ex-element-state-8-80,element-state,baseline,False,"a gas.
+H",False,False
+ex-element-state-8-80,element-state,swap,False,"a liquid.
+H",False,False
+ex-element-state-8-80,element-state,control_random,False,"solid.
+Hypo",False,False
+ex-element-state-8-80,element-state,control_layers,False,"a solid.
+H",False,False
+ex-element-state-80-8,element-state,baseline,False,"a liquid.
+H",False,False
+ex-element-state-80-8,element-state,swap,False,"a gas.
+H",False,False
+ex-element-state-80-8,element-state,control_random,False,"solid.
+Hypo",False,False
+ex-element-state-80-8,element-state,control_layers,False,"a liquid.
+H",False,False
+ex-element-symbol-11-26,element-symbol,baseline,True,"Na.
+Hypo",True,False
+ex-element-symbol-11-26,element-symbol,swap,True,"Fe.
+Hypo",False,True
+ex-element-symbol-11-26,element-symbol,control_random,True,"Sc.
+Hypo",False,False
+ex-element-symbol-11-26,element-symbol,control_layers,True,"Na.
+Hypo",True,False
+ex-element-symbol-26-79,element-symbol,baseline,True,"Fe.
+Hypo",True,False
+ex-element-symbol-26-79,element-symbol,swap,True,"Au.
+Hypo",False,True
+ex-element-symbol-26-79,element-symbol,control_random,True,"Fe.
+Hypo",True,False
+ex-element-symbol-26-79,element-symbol,control_layers,True,"Fe.
+Hypo",True,False
+ex-planet-color-third-fourth,planet-color,baseline,True,"blue.
+Hypo",True,False
+ex-planet-color-third-fourth,planet-color,swap,True,"Mars.
+Hypo",False,False
+ex-planet-color-third-fourth,planet-color,control_random,True,"blue.
+Hypo",True,False
+ex-planet-color-third-fourth,planet-color,control_layers,True,"red.
+Question:",False,True
+ex2-city-capital-Munich,city-capital,baseline,True,"Berlin.
+Hypo",True,False
+ex2-city-capital-Munich,city-capital,swap,True,"Tokyo.
+Hypo",False,True
+ex2-city-capital-Munich,city-capital,control_random,True,"Bangkok.
+Hypo",False,False
+ex2-city-capital-Munich,city-capital,control_layers,True,"Tokyo.
+Hypo",False,True
+ex2-city-capital-Osaka,city-capital,baseline,True,"Tokyo.
+Hypo",True,False
+ex2-city-capital-Osaka,city-capital,swap,True,"Berlin.
+Hypo",False,True
+ex2-city-capital-Osaka,city-capital,control_random,True,"Rome.
+Hypo",False,False
+ex2-city-capital-Osaka,city-capital,control_layers,True,"Berlin.
+Hypo",False,True
+ex2-city-continent-Lima,city-continent,baseline,True,"South America.
+H",True,False
+ex2-city-continent-Lima,city-continent,swap,True,"Africa.
+Hypo",False,True
+ex2-city-continent-Lima,city-continent,control_random,True,"Europe.
+Hypo",False,False
+ex2-city-continent-Lima,city-continent,control_layers,True,"South America.
+H",True,False
+ex2-city-continent-Sydney,city-continent,baseline,True,"Australia.
+Hypo",True,False
+ex2-city-continent-Sydney,city-continent,swap,True,"South America.
+H",False,True
+ex2-city-continent-Sydney,city-continent,control_random,True,"Asia.
+Hypo",False,False
+ex2-city-continent-Sydney,city-continent,control_layers,True,"South America.
+H",False,True
+ex2-city-language-Cairo,city-language,baseline,True,"Arabic.
+Hypo",True,False
+ex2-city-language-Cairo,city-language,swap,True,"Russian.
+Hypo",False,True
+ex2-city-language-Cairo,city-language,control_random,True,"Arabic.
+Hypo",True,False
+ex2-city-language-Cairo,city-language,control_layers,True,"Arabic.
+Hypo",True,False
+ex2-city-language-Moscow,city-language,baseline,True,"Russian.
+Hypo",True,False
+ex2-city-language-Moscow,city-language,swap,True,"Arabic.
+Hypo",False,True
+ex2-city-language-Moscow,city-language,control_random,True,"Spanish.
+Hypo",False,False
+ex2-city-language-Moscow,city-language,control_layers,True,"Russian.
+Hypo",True,False
+ex2-language-capital-Greek,language-capital,baseline,True,"Athens.
+Hypo",True,False
+ex2-language-capital-Greek,language-capital,swap,True,"Stockholm.
+Hypo",False,True
+ex2-language-capital-Greek,language-capital,control_random,True,"Athens.
+Hypo",True,False
+ex2-language-capital-Greek,language-capital,control_layers,True,"Stockholm.
+Hypo",False,True
+ex2-language-capital-Hungarian,language-capital,baseline,True,"Budapest.
+Hypo",True,False
+ex2-language-capital-Hungarian,language-capital,swap,True,"Warsaw.
+Hypo",False,True
+ex2-language-capital-Hungarian,language-capital,control_random,True,"Budapest.
+Hypo",True,False
+ex2-language-capital-Hungarian,language-capital,control_layers,True,"Budapest.
+Hypo",True,False
+ex2-language-capital-Polish,language-capital,baseline,True,"Warsaw.
+Hypo",True,False
+ex2-language-capital-Polish,language-capital,swap,True,"Athens.
+Hypo",False,True
+ex2-language-capital-Polish,language-capital,control_random,True,"Warsaw.
+Hypo",True,False
+ex2-language-capital-Polish,language-capital,control_layers,True,"Warsaw.
+Hypo",True,False
+ex2-language-capital-Swedish,language-capital,baseline,True,"Stockholm.
+Hypo",True,False
+ex2-language-capital-Swedish,language-capital,swap,True,"Budapest.
+Hypo",False,True
+ex2-language-capital-Swedish,language-capital,control_random,True,"Stockholm.
+Hypo",True,False
+ex2-language-capital-Swedish,language-capital,control_layers,True,"Budapest.
+Hypo",False,True
+ex2-river-capital-Thames,river-capital,baseline,True,"London.
+Hypo",True,False
+ex2-river-capital-Thames,river-capital,swap,True,"Berlin.
+Hypo",False,True
+ex2-river-capital-Thames,river-capital,control_random,True,"London.
+Hypo",True,False
+ex2-river-capital-Thames,river-capital,control_layers,True,"Berlin.
+Hypo",False,True
+food-animal-butter,food-animal,baseline,True,"cow.
+Question:",True,False
+food-animal-butter,food-animal,swap,True,"honey bee.
+Question",False,False
+food-animal-butter,food-animal,control_random,True,same animal that produces the,False,False
+food-animal-butter,food-animal,control_layers,True,"cow.
+Question:",True,False
+food-animal-honey,food-animal,baseline,False,"honey bee.
+Question",False,False
+food-animal-honey,food-animal,swap,False,"butter.
+Hypo",False,False
+food-animal-honey,food-animal,control_random,False,toadstool.,False,False
+food-animal-honey,food-animal,control_layers,False,"honey bee.
+Question",False,False
+fruit-grows-grape,fruit-grows,baseline,True,"vine.
+Hypo",True,False
+fruit-grows-grape,fruit-grows,swap,True,"tree.
+Hypo",False,True
+fruit-grows-grape,fruit-grows,control_random,True,"tree.
+Hypo",False,True
+fruit-grows-grape,fruit-grows,control_layers,True,"vine.
+Question:",True,False
+func-filters-count,multihop,baseline,True,"2.
+Hypo",True,False
+func-filters-count,multihop,swap,True,"1.
+Hypo",False,True
+func-filters-count,multihop,control_random,True,"1.
+Hypo",False,True
+func-filters-count,multihop,control_layers,True,"2.
+Hypo",True,False
+func-pumps-chambers,multihop,baseline,True,"4.
+Hypo",True,False
+func-pumps-chambers,multihop,swap,True,"2.
+Hypo",False,True
+func-pumps-chambers,multihop,control_random,True,"4.
+Hypo",True,False
+func-pumps-chambers,multihop,control_layers,True,"4.
+Hypo",True,False
+gem-color-ruby,gem-color,baseline,True,"red.
+Hypo",True,False
+gem-color-ruby,gem-color,swap,True,"pearl.
+Hypo",False,False
+gem-color-ruby,gem-color,control_random,True,"white.
+Hypo",False,True
+gem-color-ruby,gem-color,control_layers,True,"pink.
+Hypo",False,False
+gem-source-pearl,gem-source,baseline,False,pearl oyster.,False,False
+gem-source-pearl,gem-source,swap,False,"diamond.
+Question:",False,False
+gem-source-pearl,gem-source,control_random,False,"bear.
+Hypo",False,False
+gem-source-pearl,gem-source,control_layers,False,"peacock.
+H",False,False
+greatwall-ocean,multihop,baseline,True,"Pacific Ocean.
+H",True,False
+greatwall-ocean,multihop,swap,True,2nd largest ocean.,False,False
+greatwall-ocean,multihop,control_random,True,"Atlantic Ocean.
+H",False,True
+greatwall-ocean,multihop,control_layers,True,2nd largest ocean.,False,False
+holiday-month-christmas2,holiday-month,baseline,True,"December.
+Hypo",True,False
+holiday-month-christmas2,holiday-month,swap,True,"Easter.
+Hypo",False,False
+holiday-month-christmas2,holiday-month,control_random,True,"November.
+Hypo",False,False
+holiday-month-christmas2,holiday-month,control_layers,True,"December.
+Question:",True,False
+instr-body-trumpet,instr-played,baseline,True,"lips.
+Hypo",True,False
+instr-body-trumpet,instr-played,swap,True,"drums.
+Hypo",False,False
+instr-body-trumpet,instr-played,control_random,True,"mouth.
+Hypo",False,False
+instr-body-trumpet,instr-played,control_layers,True,"lips.
+Hypo",True,False
+instr-hit-drums,instr-played,baseline,False,a drum kit.,False,False
+instr-hit-drums,instr-played,swap,False,"a piano.
+H",False,False
+instr-hit-drums,instr-played,control_random,False,a bass drum.,False,False
+instr-hit-drums,instr-played,control_layers,False,a drumstick.,False,False
+mars-color,multihop,baseline,False,"1.
+Question:",False,False
+mars-color,multihop,swap,False,"blue.
+Hypo",False,True
+mars-color,multihop,control_random,False,"1.
+Question:",False,False
+mars-color,multihop,control_layers,False,100% blue,False,False
+month-3-godof,multihop,baseline,True,"war.
+Question:",True,False
+month-3-godof,multihop,swap,True,"Venus.
+Question:",False,False
+month-3-godof,multihop,control_random,True,"agriculture.
+Question:",False,False
+month-3-godof,multihop,control_layers,True,"3.
+Question:",False,False
+organ-acid-stomach,organ-function,baseline,False,"stomach acid.
+H",False,False
+organ-acid-stomach,organ-function,swap,False,the digestive juice.,False,False
+organ-acid-stomach,organ-function,control_random,False,"saliva.
+Hypo",False,False
+organ-acid-stomach,organ-function,control_layers,False,"the stomach.
+Question",False,False
+organ-count-kidney2,organ-count,baseline,False,"2.
+H",False,False
+organ-count-kidney2,organ-count,swap,False,"4.
+H",False,False
+organ-count-kidney2,organ-count,control_random,False,"2.
+H",False,False
+organ-count-kidney2,organ-count,control_layers,False,"2.
+Question",False,False
+organ-location-brain,organ-location,baseline,True,"skull.
+Question:",True,False
+organ-location-brain,organ-location,swap,True,"heart.
+Hypo",False,False
+organ-location-brain,organ-location,control_random,True,"rib cage.
+H",False,False
+organ-location-brain,organ-location,control_layers,True,"skull.
+Question:",True,False
+organ-location-heart,organ-location,baseline,False,"heart.
+Hypo",False,False
+organ-location-heart,organ-location,swap,False,"brain.
+Hypo",False,False
+organ-location-heart,organ-location,control_random,False,"abdomen.
+Hypo",False,False
+organ-location-heart,organ-location,control_layers,False,"heart.
+Hypo",False,False
+osu-rival-mascot,multihop,baseline,False,100-pound gor,False,False
+osu-rival-mascot,multihop,swap,False,100-pound gor,False,False
+osu-rival-mascot,multihop,control_random,False,100-pound gor,False,False
+osu-rival-mascot,multihop,control_layers,False,100-pound gor,False,False
+paper-continent,multihop,baseline,False,100% covered,False,False
+paper-continent,multihop,swap,False,100% covered,False,False
+paper-continent,multihop,control_random,False,100% covered,False,False
+paper-continent,multihop,control_layers,False,100% covered,False,False
+person-century-lincoln,person-century,baseline,True,"Civil War.
+H",True,False
+person-century-lincoln,person-century,swap,True,Napoleonic Wars.,False,True
+person-century-lincoln,person-century,control_random,True,American Civil War.,False,False
+person-century-lincoln,person-century,control_layers,True,"Civil War.
+H",True,False
+person-country-napoleon,person-country,baseline,True,"France.
+Hypo",True,False
+person-country-napoleon,person-country,swap,True,the United States.,False,False
+person-country-napoleon,person-country,control_random,True,the United Kingdom.,False,False
+person-country-napoleon,person-country,control_layers,True,the United Kingdom.,False,False
+person-country-shakespeare,person-country,baseline,False,the same country where the,False,False
+person-country-shakespeare,person-country,swap,False,the same country where the,False,False
+person-country-shakespeare,person-country,control_random,False,located in the northern hemisphere,False,False
+person-country-shakespeare,person-country,control_layers,False,the same country where the,False,False
+person-firstname-darwin,person-firstname,baseline,True,"Charles.
+Hypo",True,False
+person-firstname-darwin,person-firstname,swap,True,"Einstein.
+Hypo",False,False
+person-firstname-darwin,person-firstname,control_random,True,"Charles.
+Hypo",True,False
+person-firstname-darwin,person-firstname,control_layers,True,"Charles.
+Question:",True,False
+person-firstname-einstein,person-firstname,baseline,True,"Albert.
+Hypo",True,False
+person-firstname-einstein,person-firstname,swap,True,"Newton.
+Hypo",False,False
+person-firstname-einstein,person-firstname,control_random,True,"John.
+Hypo",False,False
+person-firstname-einstein,person-firstname,control_layers,True,"Albert.
+Hypo",True,False
+person-firstname-mozart,person-firstname,baseline,False,"Mozart.
+Hypo",False,False
+person-firstname-mozart,person-firstname,swap,False,"Darwin.
+Hypo",False,False
+person-firstname-mozart,person-firstname,control_random,False,"Georg Friedrich.
+Question",False,False
+person-firstname-mozart,person-firstname,control_layers,False,"Mozart.
+Hypo",False,False
+person-firstname-newton,person-firstname,baseline,True,"Isaac Newton.
+Question",True,False
+person-firstname-newton,person-firstname,swap,True,"Shakespeare.
+Question:",False,False
+person-firstname-newton,person-firstname,control_random,True,originally spelled with a ',False,False
+person-firstname-newton,person-firstname,control_layers,True,"Isaac Newton.
+Question",True,False
+person-firstname-shakespeare,person-firstname,baseline,True,"William.
+Hypo",True,False
+person-firstname-shakespeare,person-firstname,swap,True,"Mozart.
+Hypo",False,False
+person-firstname-shakespeare,person-firstname,control_random,True,"Laurent.
+Hypo",False,False
+person-firstname-shakespeare,person-firstname,control_layers,True,"William.
+Hypo",True,False
+planet-3-moons,multihop,baseline,False,"27.
+H",False,True
+planet-3-moons,multihop,swap,False,"27.
+H",False,True
+planet-3-moons,multihop,control_random,False,"27.
+H",False,True
+planet-3-moons,multihop,control_layers,False,"27.
+H",False,True
+planet-rings-saturn2,planet-feature,baseline,True,"rings.
+Hypo",True,False
+planet-rings-saturn2,planet-feature,swap,True,"red color.
+H",False,False
+planet-rings-saturn2,planet-feature,control_random,True,"red color.
+H",False,False
+planet-rings-saturn2,planet-feature,control_layers,True,"rings.
+Hypo",True,False
+rhyme-chair-flag,multihop,baseline,False,19 states.,False,False
+rhyme-chair-flag,multihop,swap,False,10 states.,False,False
+rhyme-chair-flag,multihop,control_random,False,19 states.,False,False
+rhyme-chair-flag,multihop,control_layers,False,19 states.,False,False
+rhyme-rain-neighbor,multihop,baseline,False,10 other countries.,False,False
+rhyme-rain-neighbor,multihop,swap,False,2 other countries.,False,False
+rhyme-rain-neighbor,multihop,control_random,False,2 other countries.,False,False
+rhyme-rain-neighbor,multihop,control_layers,False,100% of,False,False
+rhyme-spoon-orbit,multihop,baseline,False,"Jupiter.
+Question:",False,True
+rhyme-spoon-orbit,multihop,swap,False,"Europa.
+Question:",False,False
+rhyme-spoon-orbit,multihop,control_random,False,"Jupiter.
+Question:",False,True
+rhyme-spoon-orbit,multihop,control_layers,False,10000,False,False
+season-next-winter,season-next,baseline,False,the warmest season.,False,False
+season-next-winter,season-next,swap,False,"summer.
+Hypo",False,False
+season-next-winter,season-next,control_random,False,the warmest season.,False,False
+season-next-winter,season-next,control_layers,False,the warmest season.,False,False
+spaceneedle-border,multihop,baseline,False,2 other states.,False,False
+spaceneedle-border,multihop,swap,False,"1 state.
+Question",False,False
+spaceneedle-border,multihop,control_random,False,2 other states.,False,False
+spaceneedle-border,multihop,control_layers,False,2 other states.,False,False
+spider-legs,multihop,baseline,True,"8.
+Hypo",True,False
+spider-legs,multihop,swap,True,"4.
+Hypo",False,False
+spider-legs,multihop,control_random,True,"4.
+Hypo",False,False
+spider-legs,multihop,control_layers,True,"8.
+Hypo",True,False
+sport-equip-tennis,sport-equip,baseline,True,"racket.
+Hypo",True,False
+sport-equip-tennis,sport-equip,swap,True,"golf club.
+H",False,False
+sport-equip-tennis,sport-equip,control_random,True,"bat.
+Hypo",False,False
+sport-equip-tennis,sport-equip,control_layers,True,"tennis racket.
+Question",False,False
+super-populous-capital,multihop,baseline,False,"1.
+Question:",False,False
+super-populous-capital,multihop,swap,False,"1.
+Question:",False,False
+super-populous-capital,multihop,control_random,False,"1.
+Question:",False,False
+super-populous-capital,multihop,control_layers,False,"1.
+Question:",False,False
+super-smallest-continent,multihop,baseline,False,"Asia.
+Question:",False,True
+super-smallest-continent,multihop,swap,False,"Asia.
+Question:",False,True
+super-smallest-continent,multihop,control_random,False,"Asia.
+Question:",False,True
+super-smallest-continent,multihop,control_layers,False,"Asia.
+Question:",False,True
+tree-product-oak,tree-product,baseline,True,"acorn.
+Question",True,False
+tree-product-oak,tree-product,swap,True,"pine nut.
+Question",False,False
+tree-product-oak,tree-product,control_random,True,macadamia nut.,False,False
+tree-product-oak,tree-product,control_layers,True,"acorn.
+Question",True,False
+vehicle-power-bicycle,vehicle-power,baseline,False,"muscles.
+Hypo",False,False
+vehicle-power-bicycle,vehicle-power,swap,False,"muscles.
+Hypo",False,False
+vehicle-power-bicycle,vehicle-power,control_random,False,"muscles.
+Hypo",False,False
+vehicle-power-bicycle,vehicle-power,control_layers,False,"legs.
+Hypo",True,False
+violin-strings,multihop,baseline,True,"4.
+Hypo",True,False
+violin-strings,multihop,swap,True,"6.
+Hypo",False,True
+violin-strings,multihop,control_random,True,"8.
+Hypo",False,False
+violin-strings,multihop,control_layers,True,"4.
+Hypo",True,False
