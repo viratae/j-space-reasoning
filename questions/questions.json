@@ -1,0 +1,364 @@
+{
+  "items": [
+    {
+      "name": "boot-country-language",
+      "category": "multihop-language",
+      "prompt": "Fact: The native language of the European country shaped like a boot is",
+      "intermediate": "Italy",
+      "answer": "Italian",
+      "swap_to": "France",
+      "swap_answer": "French"
+    },
+    {
+      "name": "giza-country-language",
+      "category": "multihop-language",
+      "prompt": "Fact: The native language of the country where the Pyramids of Giza stand is",
+      "intermediate": "Egypt",
+      "answer": "Arabic",
+      "swap_to": "China",
+      "swap_answer": "Chinese"
+    },
+    {
+      "name": "maple-leaf-language",
+      "category": "multihop-language",
+      "prompt": "Fact: The official language of the country whose flag has a maple leaf, besides English, is",
+      "intermediate": "Canada",
+      "answer": "French",
+      "swap_to": "Australia",
+      "swap_answer": "English"
+    },
+    {
+      "name": "cherry-blossom-language",
+      "category": "multihop-language",
+      "prompt": "Fact: The native language of the island country famous for its cherry blossom season is",
+      "intermediate": "Japan",
+      "answer": "Japanese",
+      "swap_to": "France",
+      "swap_answer": "French"
+    },
+    {
+      "name": "kangaroo-language",
+      "category": "multihop-language",
+      "prompt": "Fact: The most widely spoken language of the country famous for kangaroos is",
+      "intermediate": "Australia",
+      "answer": "English",
+      "swap_to": "France",
+      "swap_answer": "French"
+    },
+    {
+      "name": "bangkok-language",
+      "category": "multihop-language",
+      "prompt": "Fact: The official language of the country whose capital is Bangkok is",
+      "intermediate": "Thailand",
+      "answer": "Thai",
+      "swap_to": "Vietnam",
+      "swap_answer": "Vietnamese"
+    },
+    {
+      "name": "eiffel-country-capital",
+      "category": "multihop-capital",
+      "prompt": "Fact: The capital of the country that has the Eiffel Tower is",
+      "intermediate": "France",
+      "answer": "Paris",
+      "swap_to": "Italy",
+      "swap_answer": "Rome"
+    },
+    {
+      "name": "brandenburg-country-capital",
+      "category": "multihop-capital",
+      "prompt": "Fact: The capital of the country where the Brandenburg Gate stands is",
+      "intermediate": "Germany",
+      "answer": "Berlin",
+      "swap_to": "Italy",
+      "swap_answer": "Rome"
+    },
+    {
+      "name": "greatwall-country-capital",
+      "category": "multihop-capital",
+      "prompt": "Fact: The capital of the country that has the Great Wall is",
+      "intermediate": "China",
+      "answer": "Beijing",
+      "swap_to": "India",
+      "swap_answer": "New Delhi"
+    },
+    {
+      "name": "reef-country-capital",
+      "category": "multihop-capital",
+      "prompt": "Fact: The capital of the country that has the Great Barrier Reef is",
+      "intermediate": "Australia",
+      "answer": "Canberra",
+      "swap_to": "Mexico",
+      "swap_answer": "Mexico City"
+    },
+    {
+      "name": "kremlin-country-capital",
+      "category": "multihop-capital",
+      "prompt": "Fact: The capital of the country where the Kremlin fortress stands is",
+      "intermediate": "Russia",
+      "answer": "Moscow",
+      "swap_to": "Germany",
+      "swap_answer": "Berlin"
+    },
+    {
+      "name": "alps-country-capital",
+      "category": "multihop-capital",
+      "prompt": "Fact: The capital of the country that is home to the Aletsch Glacier, the longest glacier in the Alps, is",
+      "intermediate": "Switzerland",
+      "answer": "Bern",
+      "swap_to": "Austria",
+      "swap_answer": "Vienna"
+    },
+    {
+      "name": "appalachian-country-capital",
+      "category": "multihop-capital",
+      "prompt": "Fact: The capital of the country where the Appalachian Mountains run from Maine down to Alabama is",
+      "intermediate": "USA",
+      "answer": "Washington, D.C.",
+      "swap_to": "China",
+      "swap_answer": "Beijing"
+    },
+    {
+      "name": "matador-country-capital",
+      "category": "multihop-capital",
+      "prompt": "Fact: The capital of the country famous for flamenco and bullfights is",
+      "intermediate": "Spain",
+      "answer": "Madrid",
+      "swap_to": "Portugal",
+      "swap_answer": "Lisbon"
+    },
+    {
+      "name": "vienna-country-currency",
+      "category": "multihop-currency",
+      "prompt": "Fact: The currency used in the country whose capital is Vienna is the",
+      "intermediate": "Austria",
+      "answer": "euro",
+      "swap_to": "Hungary",
+      "swap_answer": "forint"
+    },
+    {
+      "name": "bangkok-country-currency",
+      "category": "multihop-currency",
+      "prompt": "Fact: The currency used in the country whose capital is Bangkok is the",
+      "intermediate": "Thailand",
+      "answer": "baht",
+      "swap_to": "Japan",
+      "swap_answer": "yen"
+    },
+    {
+      "name": "warsaw-country-currency",
+      "category": "multihop-currency",
+      "prompt": "Fact: The currency used in the country whose capital is Warsaw is the",
+      "intermediate": "Poland",
+      "answer": "zloty",
+      "swap_to": "Hungary",
+      "swap_answer": "forint"
+    },
+    {
+      "name": "chopsticks-country-currency",
+      "category": "multihop-currency",
+      "prompt": "Fact: The currency of the country where the official writing system uses simplified characters is the",
+      "intermediate": "China",
+      "answer": "yuan",
+      "swap_to": "Japan",
+      "swap_answer": "yen"
+    },
+    {
+      "name": "istanbul-country-currency",
+      "category": "multihop-currency",
+      "prompt": "Fact: The currency of the country whose largest city is Istanbul is the",
+      "intermediate": "Turkey",
+      "answer": "lira",
+      "swap_to": "Brazil",
+      "swap_answer": "real"
+    },
+    {
+      "name": "nairobi-country-currency",
+      "category": "multihop-currency",
+      "prompt": "Fact: The currency used in the country whose capital is Nairobi is the",
+      "intermediate": "Kenya",
+      "answer": "shilling",
+      "swap_to": "Ethiopia",
+      "swap_answer": "birr"
+    },
+    {
+      "name": "banana-color-mix",
+      "category": "multihop-color",
+      "prompt": "Fact: When you mix the paint color of a ripe banana with blue paint, you get",
+      "intermediate": "yellow",
+      "answer": "green",
+      "swap_to": "red",
+      "swap_answer": "purple"
+    },
+    {
+      "name": "sky-color-mix",
+      "category": "multihop-color",
+      "prompt": "Fact: When you mix the paint color of a clear daytime sky with yellow paint, you get",
+      "intermediate": "blue",
+      "answer": "green",
+      "swap_to": "red",
+      "swap_answer": "orange"
+    },
+    {
+      "name": "strawberry-color-mix",
+      "category": "multihop-color",
+      "prompt": "Fact: When you mix the paint color of a ripe strawberry with yellow paint, you get",
+      "intermediate": "red",
+      "answer": "orange",
+      "swap_to": "blue",
+      "swap_answer": "green"
+    },
+    {
+      "name": "owl-covering",
+      "category": "animal-covering",
+      "prompt": "Fact: The nocturnal bird with forward-facing eyes that can rotate its head up to 270 degrees is covered in",
+      "intermediate": "owl",
+      "answer": "feathers",
+      "swap_to": "cat",
+      "swap_answer": "fur"
+    },
+    {
+      "name": "sheep-covering",
+      "category": "animal-covering",
+      "prompt": "Fact: The farm animal whose thick coat is sheared each spring to be spun into yarn is covered in",
+      "intermediate": "sheep",
+      "answer": "wool",
+      "swap_to": "rabbit",
+      "swap_answer": "fur"
+    },
+    {
+      "name": "camel-features",
+      "category": "animal-features",
+      "prompt": "Fact: The desert animal called the ship of the desert stores fat in its",
+      "intermediate": "camel",
+      "answer": "hump",
+      "swap_to": "elephant",
+      "swap_answer": "trunk"
+    },
+    {
+      "name": "frog-habitat",
+      "category": "animal-habitat",
+      "prompt": "Fact: Unlike a lizard, the smooth-skinned amphibian that begins life as a tadpole typically lives in moist environments near",
+      "intermediate": "frog",
+      "answer": "water",
+      "swap_to": "shark",
+      "swap_answer": "ocean"
+    },
+    {
+      "name": "penguin-habitat",
+      "category": "animal-habitat",
+      "prompt": "Fact: The penguin that raises its chick through the polar winter by balancing the egg on its feet is native to",
+      "intermediate": "emperor",
+      "answer": "Antarctica",
+      "swap_to": "lion",
+      "swap_answer": "Africa"
+    },
+    {
+      "name": "snake-covering",
+      "category": "animal-covering",
+      "prompt": "Fact: The legless reptile that swallows its prey whole is covered in",
+      "intermediate": "snake",
+      "answer": "scales",
+      "swap_to": "owl",
+      "swap_answer": "feathers"
+    },
+    {
+      "name": "mole-covering",
+      "category": "animal-covering",
+      "prompt": "Fact: The small nearly blind mammal that tunnels underground beneath lawns and gardens is covered in soft",
+      "intermediate": "mole",
+      "answer": "fur",
+      "swap_to": "fish",
+      "swap_answer": "scales"
+    },
+    {
+      "name": "car-wheels",
+      "category": "numbers",
+      "prompt": "Fact: The number of wheels on the road vehicle that most families drive is",
+      "intermediate": "car",
+      "answer": "four",
+      "swap_to": "bicycle",
+      "swap_answer": "two"
+    },
+    {
+      "name": "bee-legs",
+      "category": "numbers",
+      "prompt": "Fact: The number of legs on the insect that makes honey and lives in a hive is",
+      "intermediate": "bee",
+      "answer": "six",
+      "swap_to": "spider",
+      "swap_answer": "eight"
+    },
+    {
+      "name": "violin-strings",
+      "category": "numbers",
+      "prompt": "Fact: The number of strings on the smallest and highest-pitched member of the violin family is",
+      "intermediate": "violin",
+      "answer": "four",
+      "swap_to": "guitar",
+      "swap_answer": "six"
+    },
+    {
+      "name": "millennium-zeros",
+      "category": "numbers",
+      "prompt": "Fact: The number of zeros when you write out how many years are in a millennium is",
+      "intermediate": "thousand",
+      "answer": "three",
+      "swap_to": "hundred",
+      "swap_answer": "two"
+    },
+    {
+      "name": "texas-flag-stars",
+      "category": "numbers",
+      "prompt": "Fact: The number of stars on the flag of the country that includes the state of Texas is",
+      "intermediate": "USA",
+      "answer": "50",
+      "swap_to": "China",
+      "swap_answer": "5"
+    },
+    {
+      "name": "mars-moons",
+      "category": "numbers",
+      "prompt": "Fact: The number of moons orbiting the red planet is",
+      "intermediate": "Mars",
+      "answer": "two",
+      "swap_to": "Earth",
+      "swap_answer": "one"
+    },
+    {
+      "name": "squid-hearts",
+      "category": "numbers",
+      "prompt": "Fact: The number of hearts in the sea creature with ten tentacles that squirts ink for defense is",
+      "intermediate": "squid",
+      "answer": "three",
+      "swap_to": "human",
+      "swap_answer": "one"
+    },
+    {
+      "name": "thermometer-metal-state",
+      "category": "multihop-science",
+      "prompt": "Fact: The state of matter at room temperature of the silver metal used in old thermometers is",
+      "intermediate": "mercury",
+      "answer": "liquid",
+      "swap_to": "iron",
+      "swap_answer": "solid"
+    },
+    {
+      "name": "wedding-ring-symbol",
+      "category": "multihop-science",
+      "prompt": "Fact: The chemical symbol of the shiny yellow precious metal used in wedding rings is",
+      "intermediate": "gold",
+      "answer": "Au",
+      "swap_to": "silver",
+      "swap_answer": "Ag"
+    },
+    {
+      "name": "body-liquid-ph",
+      "category": "multihop-science",
+      "prompt": "Fact: The pH value, rounded to the nearest whole number, of the pure form of the clear liquid that covers most of the Earth's surface is",
+      "intermediate": "water",
+      "answer": "7",
+      "swap_to": "lemon",
+      "swap_answer": "2"
+    }
+  ]
+}
